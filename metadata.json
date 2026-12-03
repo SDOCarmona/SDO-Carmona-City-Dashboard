@@ -1,0 +1,6 @@
+{
+  "name": "SDO Carmona City Dashboard",
+  "description": "Educational assessment analytics dashboard comparing BOSY and MOSY performance across Key Stages in English, Filipino, and RMA Numeracy for SDO Carmona City.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
